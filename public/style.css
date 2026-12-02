@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+html, body {
+    background: #c0b7b7;
+}
+
+.form-container {
+    width: 600px;
+    min-height: 750px;
+    margin: 40px auto;
+    padding: 40px;
+    background-color: white;
+}
+
+.contact-form {
+    width: 520px;
+}
+
+input, textarea {
+    width: 520px;
+    margin-top: 24px;
+    border: none;
+    border-bottom: 1px solid black;
+    padding: 10px;
+}
+
+.submit {
+    width: 520px;
+    border: 1px solid black;
+    padding: 16px;
+    text-align: center;
+    background-color: white;
+    cursor: pointer;
+}
+
+.submit:hover {
+    opacity: 0.6;
+}
